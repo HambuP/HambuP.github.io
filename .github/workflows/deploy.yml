@@ -32,6 +32,7 @@ jobs:
         with:
           repository: HambuP/software-rasterizer
           path: docs-src
+          lfs: true
 
       - uses: actions/setup-python@v5
         with:
